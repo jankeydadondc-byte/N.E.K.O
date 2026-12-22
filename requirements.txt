@@ -235,7 +235,7 @@ kiwisolver==1.4.9
     # via matplotlib
 loguru==0.7.3
     # via n-e-k-o
-lxml==6.0.2
+lxml==6.1.0
     # via
     #   bilibili-api-python
     #   python-docx
