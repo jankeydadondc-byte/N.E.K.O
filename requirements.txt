@@ -353,7 +353,7 @@ pydantic-core==2.33.2
     # via
     #   browser-use-sdk
     #   pydantic
-pydantic-settings==2.12.0
+pydantic-settings==2.14.2
     # via mcp
 pyee==13.0.1
     # via playwright
