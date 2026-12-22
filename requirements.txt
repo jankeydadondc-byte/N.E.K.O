@@ -1121,7 +1121,7 @@ python-dotenv==1.2.1
     #   browser-use
     #   n-e-k-o
     #   pydantic-settings
-python-multipart==0.0.20
+python-multipart==0.0.31
     # via
     #   mcp
     #   n-e-k-o
